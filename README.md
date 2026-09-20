@@ -4,6 +4,8 @@
 
 An OSINT username checker by **DEDSEC**.
 
+### ⚠ Licensed under AGPL-3.0 + Attribution. Free to use, modify, and share — NOT free to rebrand, rename, or claim as your own. See LICENSE.
+
 **NixSINT** is a OSINT tool which lets you search username many popular websites. If you're investigating a person of interest, verifying an online identity, or simply curious about your own digital footprint, this project powers the tools that make that possible.
 
 **REMEMBER!! NOT EVERY AUTOMATED TOOLS ARE 100% CORRECT EVERYTIME, YOU SHOULD CHECK MANUALLY AS WELL**
@@ -101,5 +103,5 @@ the reason instead of faking a check - that's how Discord was handled.
   out under load.
 - Even a "confident" hit is worth a quick manual click before you rely
   on it for anything that matters.
-
+  
 — DEDSEC
